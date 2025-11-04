@@ -1,0 +1,11 @@
+Algorithme ex_21_boucle_pour
+variables 
+d,i : entier 
+Début
+	écrire ("Veuillez entrer un nombre de départ : ")
+	lire(d)
+	écrire ("\tLes 10 nombres suivants est : ")
+	pour i<- d+1 à d + 10  pas 1 faire 
+		    écrire ("\n ",i)
+	finpour
+Fin

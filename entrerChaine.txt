@@ -1,0 +1,8 @@
+Algorithme lireChaine
+Variable ch: chaîne
+
+Début
+	écrire('Entrez une chaîne de caractères: ')
+	lire(ch)
+	écrire(ch)
+Fin

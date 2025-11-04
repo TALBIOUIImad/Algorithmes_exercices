@@ -1,0 +1,21 @@
+Algorithme ex_12_condition
+variables 
+x,y,w,p,s : réel 
+Début
+	écrire ("Veuillez entrer une valeur de X : ")
+	lire(x)
+	écrire ("Veuillez entrer une valeur de Y : ")
+	lire(y)
+	si x * y > 0 alors 
+		    w <- x
+		    x <- y
+		    y <- w
+		    écrire ("X = ",x,"\nY = ",y)
+		    sinon 
+		    s <- x + y
+		    p <- x * y
+		    écrire ("La somme de X et Y est : ",s)
+		    écrire ("\nLa produit de X et Y est : ",p)
+		   
+	finsi
+Fin

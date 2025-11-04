@@ -1,0 +1,14 @@
+Algorithme ex_3
+variable 
+L,la : réel 
+s,p : réel 
+Début
+	écrire (" Veuillez entrer la largeur de rectangle : ")
+	lire (la)
+	écrire (" Veuillez entrer la longueur de rectangle : ")
+	lire (L)
+	s <- la * L
+	p <- L+la+L+la
+	écrire (" La surface de rectangle est  : ",s)
+	écrire ("  La périmètre de rectangle est  : ",p)
+Fin

@@ -1,0 +1,14 @@
+Algorithme ex_8_echang
+variables 
+a , c,b : entier 
+Début
+	écrire ("Veuillez entrer un entier A : ")
+	lire (a)
+	écrire ("Veuillez entrer un entier B : ")
+	lire (b)
+        c <- a 
+		    a <- b
+		    b <- c
+	écrire (" A : ",a)
+	écrire ("\n B : ",b)
+Fin

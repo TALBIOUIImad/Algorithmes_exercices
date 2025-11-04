@@ -1,0 +1,9 @@
+Algorithme calcullaireduncercle 
+variable rayon, surface :  réel 
+constante  pi = 3.14
+Début
+	Écrire ("Entrez la valeur de rayon:")
+	Lire (rayon)
+	surface<- rayon*rayon*pi
+	Écrire ("L'aire de cercle est : ", surface)
+Fin

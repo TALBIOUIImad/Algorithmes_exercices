@@ -1,0 +1,15 @@
+Algorithme ex_29_boucle_tantque
+variables 
+n,m: entier 
+a : réel 
+Début
+n <- 0
+m <- 1000000 
+ a <- 500000 
+	tantque a < m faire 
+		    m <- m + 50000
+		    a <- a + (a * 0.08)
+		    n <- n+1
+	fintantque
+	écrire (n," ans pour dépassera la ville Agadir la ville Marrakech")
+Fin

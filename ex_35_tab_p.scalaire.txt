@@ -1,0 +1,19 @@
+Algorithme ex_35_tab_p_scalaire
+variables 
+t : tableau [3] de réel
+v : tableau [3] de réel
+i,j : entier
+p,k : réel 
+Début
+	pour i <- 1 à 3 pas 1 faire
+		    écrire ("Veuillez enter les éléments de vecteur V : ")
+		    lire (t[i])
+		    écrire ("Veuillez enter les éléments de vecteur U : ")
+		    lire (v[i])
+	finpour
+	p <- 0
+	pour i <- 1 à 3 pas 1 faire
+		    p <- p +  (t[i] * v[i])
+	finpour
+	écrire ("   Le produit scalaire de deux vecteur est : ",p)
+Fin

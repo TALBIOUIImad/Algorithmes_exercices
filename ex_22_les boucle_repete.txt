@@ -1,0 +1,13 @@
+Algorithme ex_22_les_boucle_repete
+variables 
+d,i : entier 
+Début
+	écrire ("Veuillez entrer un nombre de départ : ")
+	lire(d)
+	écrire ("\tLes 10 nombres suivants est : \n")
+	i <- d+1
+	répéter 
+		    écrire ("\n ",i)
+		    i <- i + 1
+	jusqua i > d+10
+Fin

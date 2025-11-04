@@ -1,0 +1,24 @@
+Algorithme ex_14_condition
+variables 
+age : entier 
+Début
+	écrire ("Veuillez entrer votre âge : ")
+	lire (age)
+	si age = 6 ou age = 7 alors
+		    		    
+	finsi		    
+	finsiécrire (" Poussin")
+		    sinon 
+	si age = 8 ou age = 9 alors
+		    écrire (" Pupille")
+	sinon 
+	si age = 10 ou age = 11 alors
+		    écrire (" Minime")
+		    sinon
+		    si age >= 12  alors
+		    écrire (" Cadet")
+		    finsi
+		    finsi 
+		    finsi
+		    finsi
+Fin

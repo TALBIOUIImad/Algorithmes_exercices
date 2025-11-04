@@ -1,0 +1,14 @@
+Algorithme boucle_répéter
+variable 
+i,n,s : entier 
+Début
+	répéter 
+		    écrire("Veuillez entrer un nombre entier supérieur à 1 : ")
+		    lire(n)
+	jusqua n >1 
+	s <- 0
+	Pour i <- 1 à n pas 1 faire 
+	s <- s + i
+	finpour 
+	écrire ("la somme de ",n ," est : ",s)
+Fin

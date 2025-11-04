@@ -1,0 +1,14 @@
+Algorithme ex_9_echang_high
+variables 
+a ,b : entier 
+Début
+	écrire ("Veuillez entrer un entier A : ")
+	lire (a)
+	écrire ("Veuillez entrer un entier B : ")
+	lire (b)
+        a <- a + b
+		    b <- a - b
+		  a  <- a - b
+	écrire (" A : ",a)
+	écrire ("\n B : ",b)
+Fin

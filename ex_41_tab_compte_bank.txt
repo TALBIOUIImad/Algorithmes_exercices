@@ -1,0 +1,15 @@
+Algorithme ex_41_tab_compte_bank
+variables 
+t : tableau [20]de entier 
+s : réel 
+i : entier 
+Début
+	s <- 1000 
+	pour i <- 1 à 20 pas 1 faire 
+		    s <- s + (1000 * 0.02)
+		    t[i] <- s
+	finpour
+	pour i <- 1 à 20 pas 1 faire 
+	écrire ("\n\n  A l'anniversaire de Mehamed ",i," ans la somme acqurise sur le compte est : ",t[i])
+finpour
+Fin

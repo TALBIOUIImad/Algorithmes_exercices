@@ -1,0 +1,13 @@
+Algorithme ex_22_boucle_pour
+variables 
+d,i : entier 
+Début
+	écrire ("Veuillez entrer un nombre de départ : ")
+	lire(d)
+	écrire ("\tLes 10 nombres suivants est : ")
+	i <- d+1
+	tantque i <= d+10 faire 
+		    écrire ("\n ",i)
+		    i <- i+1
+	fintantque
+Fin

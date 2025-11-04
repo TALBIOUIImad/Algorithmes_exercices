@@ -1,0 +1,27 @@
+Algorithme ex_40_tab_nbre_moyenne
+variables 
+t : tableau [10] de réel 
+i : entier 
+m ,s, n : réel 
+Début
+	Pour i <- 1 à 10 pas 1 faire 
+	écrire ("Veuillez saisir la note de l' étudiant ",i," : ")
+	lire (t[i])
+	finpour 
+	s <- 0
+	Pour i <- 1 à 10 pas 1 faire 
+	s <- s + t[i]
+  finpour 
+  m <- s / 10
+  n <- 0
+  Pour i <- 1 à 10 pas 1 faire 
+  si m < t[i] alors
+        n <- n + 1
+  finsi
+  finpour 
+  si n = 0 alors
+        écrire ("Aucun étudiant supérieure à la moyenne.")
+        sinon 
+        écrire ("Le nombre de ces notes supérieures à la moyenne de la classe est :  ",n)
+  finsi
+Fin

@@ -1,0 +1,18 @@
+Algorithme ex_20_choix_calcul
+variables 
+x,y : entier 
+v : caractère 
+Début
+	écrire ("Veuillez entrer la valeur de X :")
+	lire(x)
+	écrire ("Veuillez entrer la valeur de Y :")
+	lire(y)
+	écrire ("Veuillez entrer le symbole de l'opération  :")
+	lire(v)
+	cas v vaut
+		    '-' : écrire ("le résultat de ",x," - ",y," est : ",x - y)
+		    '+' : écrire ("le résultat de ",x," + ",y," est : ",x + y)
+		    '*' : écrire ("le résultat de ",x," * ",y," est : ",x * y)
+		    '/' : écrire ("le résultat de ",x," / ",y," est : ",x / y)
+	fincas
+Fin

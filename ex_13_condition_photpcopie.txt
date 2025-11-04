@@ -1,0 +1,18 @@
+Algorithme ex_13_condition
+variables 
+n : entier 
+prix : réel 
+Début
+	écrire ("Veuillez entrer le nombre e photocopies : ")
+	lire(n) 
+	si  n <= 10 alors
+		    prix <- n * 0.3
+		    sinon
+		    si n <= 30 alors 
+		    		        prix <- (10 * 0.3)+ (n - 10) * 0.25
+		    		        sinon 
+		    		        prix <- (10 * 0.3)+ (20  * 0.25)+(n - 30) * 0.2
+		    finsi
+	finsi
+	écrire ("\tLe prix est : ", prix)
+Fin

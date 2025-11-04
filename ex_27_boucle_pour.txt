@@ -1,0 +1,17 @@
+Algorithme ex_27_boucle_pour
+variables 
+i,d,n : entier 
+Début
+	écrire ("Veuillez entrer un nombre positif :")
+	lire(n)
+	si n > 0 alors
+		    pour i <- 1 à n pas 1 faire 
+		 si  n mod i = 0 alors
+		 		     écrire (i," un diviseur de ",n)
+		 		     écrire ("\n")
+		 finsi
+		 finpour 
+		    sinon 
+		    écrire ("\tNul")
+	finsi
+Fin

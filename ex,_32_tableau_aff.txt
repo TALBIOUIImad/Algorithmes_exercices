@@ -1,0 +1,13 @@
+Algorithme ex_32_tableau_aff
+variables 
+t : tableau [10] de entier 
+i : entier 
+Début
+pour i <- 1 à 10  faire 
+     t[i] <- 0
+finpour
+pour i <- 1 à 10 faire 
+     écrire (t[i])
+     écrire ("\n")
+finpour
+Fin

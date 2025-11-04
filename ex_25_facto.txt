@@ -1,0 +1,21 @@
+Algorithme ex_25_facto
+variables 
+n ,i , f: entier 
+Début
+	écrire ("Veuillez entrer un nombre entier : ")
+	lire(n)
+	si n > 0 alors
+		    f <- 1
+	pour i <- 1 à n pas 1 faire 
+		    f <- f * i
+	finpour
+	écrire ("La factorielle de ",n,"! est : ",f)
+	sinon 
+	si n = 0 alors
+		    f <- 1
+		    écrire ("La factorielle de ",n,"! est : ",f)
+		    sinon 
+		    écrire ("Veuillez entrer un nombre positif ")
+	finsi
+	finsi
+Fin

@@ -1,0 +1,15 @@
+Algorithme etat_eau
+variable a: entier 
+Début
+	écrire("Veuillez entrer la valeur de température de l' eau : ")
+	lire (a)
+	si a <0 alors 
+		    écrire("L'état de l'eau est glace")
+		    sinon 
+		    si a> 0 && a<100 alors
+		    		     écrire("l'état de l'eau est liquide")   
+		    		     sinon 
+		    		     écrire("l'état de l'eau est vapeur")
+		    finsi
+	finsi
+Fin

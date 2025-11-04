@@ -1,0 +1,12 @@
+Algorithme chaiffreafaire
+variable qp : entier 
+variable prix,chiffr : réel 
+Début
+	Écrire("Veuillez entrer la quantité de produits vendus :")
+	Lire(qp)
+	Écrire("Veuillez entrer le prix de  vendus :")
+	Lire(prix)
+	chiffr <- prix * qp
+	Écrire("Le chiffre d'affaires de l' entreprise est :",chiffr)
+	
+Fin

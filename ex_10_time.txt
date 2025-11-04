@@ -1,0 +1,12 @@
+Algorithme ex_10_time
+variables
+t , s, min ,h,r  : entier 
+Début
+	écrire ("Veuillez entrer un temps entier en seconde : ")
+	lire(t)
+	h <- t div  3600 
+	r <- t mod 3600
+	min <- r  div  60
+	s <-  r mod 60 
+	écrire ("T = ",t," seconds => ",h," heures ",min," minutes ",s," seconds.")
+Fin

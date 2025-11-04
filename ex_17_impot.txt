@@ -1,0 +1,19 @@
+Algorithme ex_17_impot
+variables 
+âge : entier 
+sexe : caractère 
+Début
+	écrire ("Veuillez entrer  l'âge de l' habitant: ")
+	lire(âge)
+	écrire ("Veuillez entrer sexe de l' habitant (H/F) : ")
+	lire(sexe)
+	si sexe = 'H' et âge >= 20 alors
+		    écrire ("L'habitant est impossable")
+		    sinon 
+		    si sexe = 'F' et  âge >= 18 et âge <= 35 alors 
+		    		        écrire ("L'habitant est impossable")
+		    		        sinon 
+		    		        écrire ("L'habitant est non imposssble")
+		    finsi
+	finsi
+Fin

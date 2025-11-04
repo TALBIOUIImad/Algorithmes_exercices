@@ -1,0 +1,12 @@
+Algorithme ex_24_boucle_pour_somme
+variables 
+n,i,s : entier 
+Début
+	écrire ("Veuillez entrer la valeur de puissance n : ")
+	lire(n)
+	pour i <- 0 à n pas 1 faire 
+		    s <- 0		    
+		    s <- s + 10^i
+		    	finpour 
+	écrire ("La somme de 10 à la puissance ",n," est : ",s)
+Fin

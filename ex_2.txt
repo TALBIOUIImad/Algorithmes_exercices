@@ -1,0 +1,12 @@
+Algorithme ex_2
+variables 
+ nom : chaine 
+âge : entier 
+Début
+	écrire(" Veuillez entrer votre nom : ")
+	lire(nom)
+	écrire(" Veuillez entrer votre âge : ")
+	lire(âge)
+	écrire (" Bonjour ",nom,", tu as ", âge," ans et bienvenue à l'université")
+	
+Fin

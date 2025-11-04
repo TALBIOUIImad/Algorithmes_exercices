@@ -1,0 +1,14 @@
+Algorithme ex_11_condition
+variables 
+x , y : entier 
+Début
+	écrire ("Écrire une valeur entier X : ")
+	lire (x)
+	écrire ("Écrire une valeur entier Y : ")
+	lire (y)
+	si x * y > 0  alors
+		    écrire (" Le même signe")
+		    sinon
+		    		        écrire ("N' est pas le même signe")
+		    finsi
+Fin

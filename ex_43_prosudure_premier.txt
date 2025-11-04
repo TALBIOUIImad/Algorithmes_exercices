@@ -1,0 +1,16 @@
+Algorithme ex_43_prosudure_premier
+procédure prem(n : entier)
+début 
+    si n mod 2 = 0 alors
+            écrire ("Le nombre ",n," est non premier ")
+            sinon 
+            écrire ("Le nombre ",n," est  premier ")
+    finsi
+fin
+variables 
+n : entier 
+Début
+	écrire ("Veuillez entrer un nombre entier positif :")
+	lire(n)
+	prem(n)
+Fin

@@ -1,0 +1,18 @@
+Algorithme boucle_tanque
+variable 
+i : entier 
+Début
+	écrire ("Veuillez entrer un nombre entre 10et 20 : ")
+	lire (i)
+	tantque i <10 ou i>20 faire  
+	si i<10 alors
+  écrire ("plus petit!\n")
+  finsi
+	si i>20 alors 
+  écrire ("plus grand!\n")
+  finsi
+	écrire ("Veuillez entrer un nombre entre 10et 20 : ")
+   lire (i)
+	fintantque	
+	 écrire ("bravo! tu as smarte ")
+Fin

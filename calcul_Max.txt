@@ -1,0 +1,13 @@
+Algorithme calcul_Max
+variable a,b,max : réel 
+Début
+	Écrire("Veuillez entrer la valeur de a : ")
+	Lire(a)
+	Écrire("Veuillez entrer la valeur de b : ")
+	Lire(b)
+	max <- a
+	si max < b alors
+		    max <- b
+	finsi
+		    Écrire("la valeur maximale est : ",max)
+Fin

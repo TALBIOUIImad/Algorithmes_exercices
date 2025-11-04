@@ -1,0 +1,19 @@
+Algorithme ex_31_les_sUites
+variables 
+n,i,Ui,Un,Uj : entier 
+Début
+	répéter 
+		    écrire("VeUillez entrer le valeur de n : ")
+		    lire (n)
+	jusqua n >= 2
+	Ui <- 1
+	Uj <- 0
+	écrire (Ui)
+	pour i <- 2 à n pas 1 faire 
+	Un <- Uj  + Ui
+	écrire ("\n")
+	écrire (Un)
+	Uj <- Ui
+	Ui <- Un
+	finpour 
+Fin

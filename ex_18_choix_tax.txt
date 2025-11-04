@@ -1,0 +1,31 @@
+Algorithme ex_18_choix_tax
+variables 
+tax,s : réel 
+t : caractère
+Début
+	écrire ("Veuillez entrer le prix de produit hors taxe :")
+	lire(s)
+	écrire ("Les catégories de TVA : \n  A = 7% \n  B = 20% \n  C = 25% ")
+	écrire ("\nChoisir la catégorie de TVA :  ")
+	lire(t)
+	//si t = 'A' alors
+		   // tax <- s + (s * 0.07)
+		//    sinon 
+		 //   si t = 'B' alors 
+		//    		        tax <- s + (s * 0.2)
+	//	    		        sinon
+		//    		        si t = 'C' alors 
+//		    		       tax <- s + (s * 0.25)
+	//	    		       sinon 
+	//	    		       écrire ("La catégorie n' existe pas")
+	//	    finsi
+//	finsi
+//écrire ("\tLe prix TTC de produit est : ",tax)
+cas t vaut
+    'A' : tax <- s + (s * 0.07)
+    'B' :tax <- s + (s * 0.2)
+    'C' : tax <- s + (s * 0.25)
+    sinon :  écrire ("La catégorie n' existe pas")
+fincas
+écrire ("\tLe prix TTC de produit est : ",tax)
+Fin

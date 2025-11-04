@@ -1,0 +1,12 @@
+Algorithme ex_4
+variables
+x,y,p: réel 
+Début
+	écrire (" Veuillez entrer un réel x : ")
+	lire(x)
+	écrire (" Veuillez entrer un réel y : ")
+	lire(y)
+	p <- x^y
+	écrire ("la puissance de  ",x," à ",y," est : ",p)
+	
+Fin

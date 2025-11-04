@@ -1,0 +1,21 @@
+Algorithme tab_2_dimention
+variable
+ s,m: réel 
+ i,j : entier 
+variable t : tableau [10,10]de réel 
+Début
+	Pour i<- 1 à 5 pas 1 faire 
+	         Pour j<- 1 à 3 pas 1 faire 
+	écrire ("Veuillez entrer la note de  matière ",j,"  de l'étudiant num ",i,":")
+	lire(t[i,j])
+	finpour 
+	finpour 
+	Pour i<- 1 à 5 pas 1 faire
+	s<- 0
+	         Pour j<- 1 à 3 pas 1 faire 
+	s<- s+t[i,j]
+	finpour 
+	m <- s/3
+	écrire ("\nla moyenne de l' étudiant num ",i," est : ",m)
+	finpour 
+Fin

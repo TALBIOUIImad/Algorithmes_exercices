@@ -1,0 +1,22 @@
+Algorithme ex_19_choix_mois_j
+variables 
+mois : chaîne 
+Début
+	écrire ("Veuillez entrer le mois :")
+	lire(mois)
+	cas mois vaut
+		    "Janvier" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    "Février" : écrire ("Les nombres des joueurs de ce mois est : 28 ")
+		    "Mars" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    "Avril" : écrire ("Les nombres des joueurs de ce mois est : 30 ")
+		    "Mai" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    "Juin" : écrire ("Les nombres des joueurs de ce mois est : 30 ")
+		    "Juillet" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    "Août" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    "Septembre" : écrire ("Les nombres des joueurs de ce mois est : 30 ")
+		    "Octobre" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    "Novembre" : écrire ("Les nombres des joueurs de ce mois est : 30 ")
+		    "Décembre" : écrire ("Les nombres des joueurs de ce mois est : 31 ")
+		    sinon : écrire ("Le mois est incorrect ")
+	fincas
+Fin

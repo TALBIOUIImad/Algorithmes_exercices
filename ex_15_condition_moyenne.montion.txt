@@ -1,0 +1,30 @@
+Algorithme ex_15_condion
+variables 
+n1,n2,n3, m,s : réel 
+Début
+	écrire ("Veuillez entrer la première note (sur 20) : ")
+	lire(n1)
+	écrire ("Veuillez entrer la deuxième note (sur 20) : ")
+	lire(n2)
+	écrire ("Veuillez entrer la troisième note (sur 20) : ")
+	lire(n3)
+	s <- n1 +n2 + n3
+	m <- s / 3
+	si m < 10 alors
+		    écrire ("\tLa moyenne de l' étudiant est ",m," sur 20 avec la mention Insuffisant")
+		    sinon
+		    si m >= 10 et m <= 12 alors
+		    		        écrire ("\tLa moyenne de l' étudiant est ",m," sur 20 avec la mention Passable")
+		    		        sinon
+		    		        si m >= 12 et m <= 14 alors
+		    		        		    		            écrire ("\tLa moyenne de l' étudiant est ",m," sur 20 avec la mention Assez bien")
+		    		        		    		            sinon
+		    		        		    		            si m >= 14 et m <= 16 alors
+		    		        		    		            		    		        		    		                écrire ("\tLa moyenne de l' étudiant est ",m," sur 20 avec la mention Bien")
+		    		        		    		            		    		        		    		                sinon
+		    		        		    		            		    		        		    		                écrire ("\tLa moyenne de l' étudiant est ",m," sur 20 avec la mention Très bien")
+		    		        		    		            finsi
+		    		        finsi
+		    finsi
+	finsi
+Fin

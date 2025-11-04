@@ -1,0 +1,18 @@
+Algorithme calcul_moyenn
+variables 
+s,n,m : réel 
+i,j : entier
+ variable t : tableau [100]de réel 
+Début
+Pour i <- 1 à 5 pas 1 faire
+	écrire ("Veuillez entrer la note de l'étudiant ",i,":")
+	lire(t[i])
+	finpour 
+	s<- 0
+	Pour i<- 1 à 5 pas 1 faire 
+	s<- s+t[i]
+	finpour
+	m <- s/5
+	écrire ("la moyenne des étudiants est :", m)
+	
+Fin

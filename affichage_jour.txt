@@ -1,0 +1,19 @@
+Algorithme affichage_jour
+variable h : entier 
+Début
+écrire ("Veuillez entrer un entier entre (1et 7) :")
+lire(h)
+cas h vaut 
+    1: écrire ("lundi")
+    2: écrire ("mardi")
+    3: écrire ("mercredi")
+    4: écrire ("jeudi")
+    5: écrire ("vendredi")
+    6: écrire ("samedi")
+    7: écrire ("dimanche")
+    sinon : écrire(" le nombre ne correspond pas")
+    
+    
+fincas
+	
+Fin

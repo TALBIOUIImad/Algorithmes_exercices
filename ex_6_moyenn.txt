@@ -1,0 +1,11 @@
+Algorithme ex_6_moyenn
+variables 
+n1 ,n2, n3 ,n4 ,n5,s,m: réel 
+Début 
+	écrire ("Donner les 5  notes num : ")
+	lire(n1 ,n2, n3 ,n4 ,n5)
+	s <- n1 + n2 + n3 + n4 + n5
+	m <- s / 5 
+	écrire (" la somme des notes est : ",s)
+	écrire ("\n la moyenne des notes est : ",m)
+Fin

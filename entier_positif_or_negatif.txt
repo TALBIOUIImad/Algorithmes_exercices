@@ -1,0 +1,11 @@
+Algorithme entier_positif_or_negatif
+variable a : entier 
+Début
+	Écrire("Veuillez entrer un nombre entier : ")
+	lire(a)
+	si a >= 0 alors
+		    Écrire("la valeur  est positif")
+		    sinon 
+		    Écrire("la valeur  est négatif")
+	finsi
+Fin

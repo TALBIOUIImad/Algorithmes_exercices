@@ -1,0 +1,24 @@
+Algorithme ex_39_tab_fois_recovry
+variables 
+t : tableau [10] de entier 
+i ,n,g: entier 
+Début
+   Pour i<- 1 à 10 pas 1 faire 
+   écrire ("Veuillez saisir l'élément ",i," (entier) dans le tableau T : ")
+   lire(t[i])
+   finpour 
+   écrire ("Veuillez saisir un entier n : ")
+   lire( n)
+g <- 0 
+Pour i<- 1 à 10 pas 1 faire 
+   si n = t[i] alors 
+          g <- g+1
+          finsi
+          finpour 
+          si g = 0  alors
+          écrire (n," ne se trouve pas dans le tableau T ")
+          sinon 
+          écrire ("Le nombre d'occurrence de ",n,"  dans le tableau T est : ",g)
+   finsi
+Fin
+

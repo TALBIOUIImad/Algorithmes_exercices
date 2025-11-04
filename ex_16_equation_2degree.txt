@@ -1,0 +1,25 @@
+Algorithme ex_16_equation_2degree
+variables 
+a,b,c,x,delta,x1,x2 : entier 
+Début
+	écrire ("Veuillez entrer la valeur de a : ")
+	lire(a)
+	écrire ("Veuillez entrer la valeur de b : ")
+	lire(b)
+	écrire ("Veuillez entrer la valeur de c : ")
+	lire(c)
+	delta <- b^2 - 4 * a * c
+	si delta < 0 alors
+		    écrire ("Null")
+		    sinon
+		    si delta = 0 alors 
+		    		        x <- -b / 2*a
+		    		        écrire (" X = ",x)
+		    		        sinon
+		    		        x1 <- -b + sqrt(delta) / 2 * a
+		    		        x2 <- -b - sqrt(delta) / 2 * a
+		    		        écrire (" X1 = ",x1," \n X2 = ",x2)
+		    		        
+		    finsi
+	finsi
+Fin

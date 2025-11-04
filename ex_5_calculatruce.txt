@@ -1,0 +1,19 @@
+Algorithme ex_5_operation
+variables 
+x ,y : réel 
+s,p : réel 
+def,divv : réel 
+Début
+	écrire ("Veuillez entrer un réel X : ")
+	lire (x)
+	écrire ("Veuillez entrer un réel Y : ")
+	lire (y)
+	s <- x + y
+	p <- x * y
+	def <- x - y 
+	divv <- x / y
+	écrire (" la somme est : ",s)
+	écrire ("\n la produit est : ",p)
+	écrire ("\n la différence est : ",def)
+	écrire ("\n la division est : ",divv)
+Fin

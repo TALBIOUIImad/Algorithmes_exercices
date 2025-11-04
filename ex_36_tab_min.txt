@@ -1,0 +1,18 @@
+Algorithme ex_36_tab_min
+variables 
+T : tableau [10] de entier 
+i : entier 
+ min : réel 
+Début
+	Pour i <- 1 à 10 pas 1 faire 
+	écrire ("Veuillez entrer l'élément ",i," dans le tableau T : ")
+	lire (T[i])
+	finpour
+ min <- T[1] 
+  Pour i <- 1 à 10 pas 1 faire 
+ si min > T[i] alors
+      min <- T[i]
+ finsi
+  finpour
+ écrire ("Le minimum dans le tableau T est : ",min)
+Fin

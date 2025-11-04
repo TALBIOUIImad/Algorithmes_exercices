@@ -1,0 +1,23 @@
+Algorithme procédure_min
+procédure minimum(a: réel,b : réel )
+variables
+min : réel
+Début 
+si a < b alors 
+min <- a 
+sinon 
+min <- b
+finsi
+écrire ("Le minimum est : ",min)
+Fin 
+variables 
+	a,b : réel 
+Début
+écrire ("====>Programme pour calculer le minimum<====\n\n")
+écrire ("Veuillez entrer le premier élément :")
+lire(a)
+écrire ("Veuillez entrer le deuxième élément :")
+lire(b)
+minimum (a,b)
+
+Fin

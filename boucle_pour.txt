@@ -1,0 +1,10 @@
+Algorithme boucle_pour
+variable 
+i,j : entier 
+Début
+j<- 0
+	Pour i <- 0 à 20 pas 1 faire 
+	j <-  j+i
+	finpour
+	écrire ("la somme des 20 première entier positif : ",j)
+Fin

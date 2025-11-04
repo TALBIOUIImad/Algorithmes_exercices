@@ -1,0 +1,18 @@
+Algorithme ex_37_tab_max
+variables 
+T : tableau [10] de entier 
+i : entier 
+ max : réel 
+Début
+	Pour i <- 1 à 10 pas 1 faire 
+	écrire ("Veuillez entrer l'élément ",i," dans le tableau T : ")
+	lire (T[i])
+	finpour
+ max <- T[1] 
+  Pour i <- 1 à 10 pas 1 faire 
+ si max < T[i] alors
+      max <- T[i]
+ finsi
+  finpour
+ écrire ("Le minimum dans le tableau T est : ",max)
+Fin

@@ -1,0 +1,23 @@
+Algorithme fct_min
+Fonction minimum(a: réel,b : réel ): réel 
+variables
+min : réel
+Début 
+si a < b alors 
+min <- a 
+sinon 
+min <- b
+finsi
+retourner min
+Fin 
+variables 
+	a,b : réel 
+Début
+écrire ("====>Programme pour calculer le minimum<====\n\n")
+écrire ("Veuillez entrer le premier élément :")
+lire(a)
+écrire ("Veuillez entrer le deuxième élément :")
+lire(b)
+écrire ("Le minimum est : ", minimum (a,b))
+
+Fin

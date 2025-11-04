@@ -1,0 +1,15 @@
+Algorithme ch_minuscule_vers_majuscule
+Variable
+	ch: chaîne
+	i, ascii: entier
+Début
+	ecrire("Entrez une chaîne de caractères: ")
+	lire(ch)
+	pour i de 1 à long(ch) faire
+		ascii <- ch[i]
+		si(ascii >= 'a' et ascii <= 'z') alors
+			ch[i] <- ascii - 32
+		finsi
+	finpour
+	ecrire(ch)
+Fin

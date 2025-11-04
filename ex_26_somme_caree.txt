@@ -1,0 +1,14 @@
+Algorithme ex_26_somme_caree
+variables 
+i,n,s ,j: entier 
+Début
+	écrire ("Veuillez entrer un nombre entier : ")
+	lire(n)
+	s <- 0
+	j<- 1 
+	pour i <- 1 à n pas  1 faire 
+		   s <- s + j^2
+		   j <- j + 2
+	finpour
+	écrire ("La somme des carrières des ",n," premiere entier impair est : ",s)
+Fin

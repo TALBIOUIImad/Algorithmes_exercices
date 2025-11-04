@@ -1,0 +1,18 @@
+Algorithme ex_42_renverse_tab
+variables 
+t : tableau [6] de entier 
+s : tableau [6] de entier 
+i : entier 
+Début
+	Pour i <- 1 à 6 pas 1 faire 
+	écrire ("Veuillez entrer une valeur (entier) dans  tableau cas ",i,"  : ")
+	lire(t[i])
+	finpour
+	Pour i <- 1 à 6 pas 1 faire 
+	s[7 - i] <-  t[i]
+	finpour 
+	écrire ("L' inverse du tableau ")
+	Pour i <- 1 à 6 pas 1 faire  
+	écrire ("\n    Cas ",i," : ",s[i])
+	finpour
+Fin
