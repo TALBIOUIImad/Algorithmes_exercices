@@ -1,0 +1,35 @@
+Algorithme ex6_1
+Var
+A, B, C : chaine de caractères
+Début
+A <- "423"
+B <- "12"
+C <- A + B
+ecrire("C = ",C)
+Fin
+
+---------
+
+C = 42312
+
+
+-----------------------------------------------
+
+Algorithme ex6_2
+variables
+prénom,nom : chaine de caractères
+Début
+ecrire("Veuillez saisir votre nom : ")
+lire(nom)
+ecrire("Veuillez saisir votre prénom : ")
+lire(prénom)
+ecrire("Mon nom est ",nom," et mon prénom est ",prénom)
+Fin
+
+------------
+
+Veuillez saisir votre nom : Talbioui
+Veuillez saisir votre prénom : Imad
+Mon nom est Talbioui et mon prénom est Imad
+
+

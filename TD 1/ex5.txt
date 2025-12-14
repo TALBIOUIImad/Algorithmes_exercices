@@ -1,0 +1,16 @@
+Algorithme ex5
+Constante TVA <- 20.6
+Variables prixHT, prixTTC : réel
+Début 
+Ecrire("Donnez-moi le prix hors taxe :")
+lire(prixHT)
+prixTTC <- prixHT * (1 + TVA / 100)
+Ecrire(prixHT, " DH H.T. \ndevient ", prixTTC, " DH T.T.C.")
+Fin
+
+----------
+
+Donnez-moi le prix hors taxe :200
+200.0 DH H.T. 
+devient 241.2 DH T.T.C.
+

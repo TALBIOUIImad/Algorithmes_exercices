@@ -1,0 +1,18 @@
+Algorithme ex3
+Variables A, B, C : Entier
+Début
+A <- 3
+B <- 10
+C <- A + B
+B <- A + B
+A <- C
+A <- C Div B
+A <- C Mod A
+Ecrire("A= ", A, "\nB= ",B, "\nC= ",C)
+Fin
+
+---------
+
+A= 0
+B= 13
+C= 13

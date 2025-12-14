@@ -1,0 +1,32 @@
+Algorithme ex4_1
+variables 
+b,b1 : booleen
+Début
+b1 <- 3 < 7
+b <- b1 et VRAI
+ECRIRE("b1 = ",b1,"\nb = ",b)
+Fin
+
+-----------
+
+b1 = vrai
+b = vrai
+
+
+-------------------------------------------
+
+Algorithme ex4_2
+variables
+e,r : entier
+b : booleen
+Début
+e <- 5
+r <- 4
+b  <- (5 = e) ou non(r = 3,3)
+ecrire("b = ",b)
+Fin
+
+-----------
+
+b = vrai
+

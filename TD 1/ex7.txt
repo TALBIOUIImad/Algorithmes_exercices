@@ -1,0 +1,79 @@
+Algorithme ex7_1
+variables constante pi = 3.14
+variables p,r : réel //r: rayon  ,p : périmètre 
+Début
+écrire("Veuillez entrer le rayon de cercle : ")
+lire(r)
+p <- 2* r * pi 
+écrire("Le périmètre de cercle est : ",p)
+Fin
+
+-------------------
+
+Veuillez entrer le rayon de cercle : 2.3
+Le périmètre de cercle est : 14.444
+
+
+
+-------------------------------------------------------------
+
+Algorithme ex7_2
+variables c,n : entier   // c : carré , n : nombre 
+Début
+écrire("Veuillez entrer un nombre entier : ")
+lire(n)
+c <- n^2
+écrire("Le carré de ",n," est : ",c)
+Fin
+
+-------------------
+
+Veuillez entrer un nombre entier : 9
+Le carré de 9 est : 81
+
+
+
+----------------------------------------------------------------
+
+Algorithme ex7_3
+variables 
+constante a = 1
+constante b = 4 
+constante c = 3
+variable x,i : entier 
+Début
+écrire ("Veuillez entrer la valeur de X : "	)
+lire(x)
+i <- a * x^2 + b * x + c
+écrire("L'image de ",x," est : ",i)
+Fin
+
+-----------------
+
+Veuillez entrer la valeur de X : 3
+L'image de 3 est : 24
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,63 @@
+Algorithme ex8_1
+variables n1,n2,n3,n4,s,m : réel //s: somme ,m: moyenne 
+Début
+n1 <- 15.00
+n2 <- 12.00
+n3 <- 17.00
+n4 <- 19.00
+s <- n1 + n2 + n3 + n4
+m <- s / 4
+écrire("Le somme des variables est : ",s," et le moyenne est : ",m)
+Fin
+
+------------------------
+
+Le somme des variables est : 63.0 et le moyenne est : 15.75
+
+
+-------------------------------------------------------------------
+
+Algorithme ex8_2
+variables 
+a,b,c,d,e,s : entier 
+m : réel           //m : moyenne ,s : somme 
+Début
+écrire("Veuillez entrer 5  entier : ")
+lire(a,b,c,d,e)
+s <- a + b + c + d + e
+m <- s / 5 
+écrire("La somme des 5 entier est : ",s," et leur moyenne est : ",m)
+Fin
+
+----------------------
+
+Veuillez entrer 5  entier : 1
+5
+3
+1
+1
+La somme des 5 entier est : 11 et leur  est : 2.2
+
+
+-----------------------------------------------------------------------
+
+Algorithme ex8_3
+variables 
+m1,m2,m3,m4,m5,s,m : réel 
+Début
+écrire("Veuillez entrer les notes des 5 matières : ")
+lire(m1,m2,m3,m4,m5)
+s <- m1 + m2 + m3 + m4 + m5
+m <- s / 5
+écrire("La moyenne des notes de l'élève dans 5 matières est :",m)
+Fin
+
+------------------------
+
+Veuillez entrer les notes des 5 matières : 12
+10.5
+12.75
+18
+15.5
+La moyenne des notes de l'élève dans 5 matières est :13.75
+

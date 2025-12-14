@@ -1,0 +1,35 @@
+Algorithme ex2-1
+variables
+A,B : entier
+Début
+A <- 1
+B <- A + 3
+A <- 3
+Ecrire("A= ", A, "\nB= ",B)
+Fin
+
+---------
+
+A= 3
+B= 4
+
+
+------------------------------------------------------------------------------
+
+Algorithme ex2-2
+Variables A, B : Entier
+Début
+A <- 5
+B <- A + 4
+A <- A + 1
+B <- A - 4
+Ecrire("A= ", A, "\nB= ",B)
+Fin
+
+--------
+
+A= 6
+B= 2
+
+
+

@@ -1,0 +1,43 @@
+Algorithme ex10_1
+variables TTC,TVA,HT : réel 
+Début
+TVA <- 0.186
+TTC <- 165
+HT <- TTC - (TTC * TVA)
+Écrire("Le prix Hors Taxe de l'article est : ",HT)
+Fin
+
+-------------------
+
+Le prix Hors Taxe de l'article est : 134.31
+
+
+-------------------------------------------------------------------------
+
+Algorithme ex10_2
+variables 
+HT,TVA,TCC,Total_TVA,Total_HT : réel 
+qnt : entier 
+Début
+écrire("Veuillez entrer le prix hors taxe : ")
+lire(HT)
+écrire("Veuillez entrer le nombre de l'article : ")
+lire(qnt)
+écrire("Veuillez entrer le taux de TVA (en pourcentage) : ")
+lire(TVA)
+Total_HT <- HT * qnt
+Total_TVA <-  (Total_HT * (TVA /100))
+TCC <- Total_TVA + Total_HT
+écrire("Le prix Total Hors taxe est : ",Total_HT)
+écrire("\nLe Taux Total de TVA est :  ",Total_TVA)
+écrire("\nLe prix Total TCC est : ",TCC)
+Fin
+
+-------------------------------
+
+Veuillez entrer le prix hors taxe : 200
+Veuillez entrer le nombre de l'article : 4
+Veuillez entrer le taux de TVA (en pourcentage) : 20
+Le prix Total Hors taxe est : 800.0
+Le Taux Total de TVA est :  160.0
+Le prix Total TCC est : 960.0
